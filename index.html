@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitLife - Health & Fitness</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🏋️ FitLife</div>
+
+    <div class="menu">☰</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>“Your Body Can Do It. It’s Time To Convince Your Mind.”</h1>
+        <p>Track your fitness, improve your health, and transform your life.</p>
+        <a href="#features" class="btn">Start Tracking</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="section">
+
+<h2>Health Tracking</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>BMI Calculator</h3>
+        <input id="weight" placeholder="Weight (kg)">
+        <input id="height" placeholder="Height (cm)">
+        <button onclick="calcBMI()">Calculate</button>
+        <p id="bmiResult"></p>
+    </div>
+
+    <div class="card">
+        <h3>Water Intake</h3>
+        <h2 id="waterText">0 ml</h2>
+        <button onclick="addWater()">Add 250ml</button>
+    </div>
+
+    <div class="card">
+        <h3>Calories Tracker</h3>
+        <input id="calories" placeholder="Calories">
+        <button onclick="saveCalories()">Save</button>
+        <p id="calorieResult"></p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section dark">
+
+<h2>About Us</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>🔥 Arjun</h3>
+        <p>10+ years fitness trainer. Specialised in muscle gain.</p>
+    </div>
+
+    <div class="card">
+        <h3>💪 Priya</h3>
+        <p>Yoga expert & nutrition coach for healthy lifestyle.</p>
+    </div>
+
+    <div class="card">
+        <h3>🏃 Karan</h3>
+        <p>Cardio & fat loss specialist with proven results.</p>
+    </div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+
+<h2>Contact Us</h2>
+
+<div class="card contact-card">
+    <p>📍 Gandhi Nagar, 2nd Cross, Krishnagiri, Tamil Nadu</p>
+    <p>📧 abcd@gmail.com</p>
+    <p>📞 +91 98765 43210</p>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
